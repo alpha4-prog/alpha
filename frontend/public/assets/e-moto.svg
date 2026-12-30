@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Electric motorbike illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E0AE"/><stop offset="1" stop-color="#EFC87F"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D4B3E"/><stop offset="1" stop-color="#12352C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="614" cy="124" r="86" fill="#E86A33"/>
+  <circle cx="614" cy="124" r="112" fill="none" stroke="#F7F1E5" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M0 332 C120 268 220 300 318 338 C430 380 512 266 642 310 C710 334 760 334 800 320 V470 H0Z" fill="#C9D9C1"/>
+  <path d="M0 386 C140 334 258 380 372 402 C500 426 628 356 800 392 V486 H0Z" fill="#8FAD96" opacity=".8"/>
+  <rect y="472" width="800" height="128" fill="#173F35"/>
+  <path d="M0 500 H800" stroke="#F7F1E5" stroke-opacity=".22" stroke-width="3" stroke-dasharray="44 34"/>
+  <ellipse cx="405" cy="512" rx="285" ry="26" fill="#0B241E" opacity=".55"/>
+
+  <!-- rear wheel -->
+  <g>
+    <circle cx="224" cy="432" r="88" fill="#10231F"/>
+    <circle cx="224" cy="432" r="66" fill="none" stroke="#2B4E44" stroke-width="8"/>
+    <circle cx="224" cy="432" r="34" fill="#F7F1E5"/>
+    <circle cx="224" cy="432" r="13" fill="#E86A33"/>
+    <g stroke="#DCE5D9" stroke-width="5" stroke-linecap="round">
+      <path d="M224 382 V396"/><path d="M224 468 V482"/><path d="M174 432 H188"/><path d="M260 432 H274"/>
+      <path d="M189 397 L199 407"/><path d="M249 457 L259 467"/><path d="M259 397 L249 407"/><path d="M199 457 L189 467"/>
+    </g>
+  </g>
+  <!-- front wheel -->
+  <g>
+    <circle cx="586" cy="432" r="88" fill="#10231F"/>
+    <circle cx="586" cy="432" r="66" fill="none" stroke="#2B4E44" stroke-width="8"/>
+    <circle cx="586" cy="432" r="34" fill="#F7F1E5"/>
+    <circle cx="586" cy="432" r="13" fill="#E86A33"/>
+    <g stroke="#DCE5D9" stroke-width="5" stroke-linecap="round">
+      <path d="M586 382 V396"/><path d="M586 468 V482"/><path d="M536 432 H550"/><path d="M622 432 H636"/>
+      <path d="M551 397 L561 407"/><path d="M611 457 L621 467"/><path d="M621 397 L611 407"/><path d="M561 457 L551 467"/>
+    </g>
+  </g>
+
+  <!-- rear body and seat -->
+  <path d="M150 386 C156 330 208 306 282 306 H378 C420 306 444 340 462 382 L430 398 C410 366 386 352 350 352 H248 C214 352 188 370 176 400Z" fill="url(#body)"/>
+  <rect x="228" y="278" width="196" height="46" rx="23" fill="#0F2B24"/>
+  <path d="M240 290 C290 278 360 278 412 290" fill="none" stroke="#3C6155" stroke-width="5" stroke-linecap="round"/>
+  <path d="M166 372 C130 372 118 352 122 328" fill="none" stroke="#0F2B24" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="122" cy="324" r="10" fill="#E86A33"/>
+
+  <!-- footboard -->
+  <path d="M418 426 H512 L530 456 H430 C406 456 398 438 418 426Z" fill="#0F2B24"/>
+  <path d="M430 440 H508" stroke="#3C6155" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- battery and motor -->
+  <g>
+    <rect x="292" y="372" width="112" height="68" rx="18" fill="#E86A33"/>
+    <path d="M354 384 L332 414 H350 L342 432 L370 400 H351Z" fill="#F7F1E5"/>
+    <path d="M292 404 C262 404 240 420 226 432" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 12"/>
+    <circle cx="224" cy="432" r="17" fill="#E86A33" stroke="#10231F" stroke-width="6"/>
+  </g>
+
+  <!-- front shield, fork and handlebar -->
+  <path d="M528 446 C506 398 512 332 552 300 L596 272 L624 310 L592 338 C566 358 560 398 580 446Z" fill="url(#body)"/>
+  <path d="M572 332 L586 432" stroke="#0F2B24" stroke-width="13" stroke-linecap="round"/>
+  <path d="M602 314 L628 300" stroke="#F7F1E5" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <circle cx="610" cy="348" r="31" fill="#10231F"/>
+  <circle cx="610" cy="348" r="21" fill="#F2B84B"/>
+  <circle cx="610" cy="348" r="9" fill="#F7F1E5"/>
+  <path d="M574 276 L590 238" stroke="#0F2B24" stroke-width="14" stroke-linecap="round"/>
+  <path d="M550 240 C576 226 618 228 648 244" fill="none" stroke="#0F2B24" stroke-width="14" stroke-linecap="round"/>
+  <path d="M650 244 L678 260" stroke="#0F2B24" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="682" cy="262" r="10" fill="#E86A33"/>
+  <path d="M548 240 L540 296" stroke="#0F2B24" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- delivery box -->
+  <g>
+    <rect x="472" y="252" width="74" height="64" rx="12" fill="#F7F1E5" stroke="#173F35" stroke-width="5"/>
+    <path d="M509 254 V314" stroke="#E86A33" stroke-width="8"/>
+    <path d="M496 252 C496 230 522 230 522 252" fill="none" stroke="#173F35" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- charge bursts -->
+  <g fill="none" stroke="#FBF6EC" stroke-width="5" stroke-linecap="round" opacity=".85">
+    <path d="M126 190 l14 -22"/><path d="M158 214 l22 -14"/><path d="M94 226 l26 -2"/>
+  </g>
+  <g fill="#F7F1E5">
+    <circle cx="700" cy="96" r="6"/><circle cx="102" cy="116" r="5"/><circle cx="726" cy="204" r="4"/>
+  </g>
+</svg>

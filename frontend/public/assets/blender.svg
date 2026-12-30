@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Commercial blender illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E3EBD9"/><stop offset="1" stop-color="#CBDCC4"/>
+    </linearGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6B646"/><stop offset="1" stop-color="#E86A33"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="656" cy="120" r="154" fill="#F7F1E5" opacity=".8"/>
+  <circle cx="122" cy="94" r="60" fill="#F2B84B" opacity=".85"/>
+  <path d="M0 480 H800 V600 H0Z" fill="#D9B38B"/>
+  <path d="M0 480 H800" stroke="#B8885C" stroke-width="5"/>
+  <ellipse cx="400" cy="502" rx="220" ry="26" fill="#7A5537" opacity=".35"/>
+
+  <!-- lid -->
+  <rect x="318" y="118" width="164" height="34" rx="15" fill="#173F35"/>
+  <rect x="366" y="98" width="68" height="28" rx="12" fill="#0F2B24"/>
+
+  <!-- jar -->
+  <path d="M322 150 H478 L454 378 C452 392 442 402 428 402 H372 C358 402 348 392 346 378Z" fill="#FBF7EF" opacity=".82"/>
+  <path d="M322 150 H478 L454 378 C452 392 442 402 428 402 H372 C358 402 348 392 346 378Z" fill="none" stroke="#173F35" stroke-opacity=".28" stroke-width="4"/>
+  <path d="M333 260 H467 L450 374 C448 386 440 393 428 393 H372 C360 393 352 386 350 374Z" fill="url(#juice)"/>
+  <path d="M332 258 C354 238 374 272 398 252 C424 232 446 266 468 250 V270 H331Z" fill="#F6B646"/>
+  <circle cx="378" cy="318" r="8" fill="#FBE3A8" opacity=".8"/>
+  <circle cx="420" cy="346" r="6" fill="#FBE3A8" opacity=".8"/>
+  <circle cx="404" cy="290" r="4" fill="#FBE3A8" opacity=".8"/>
+  <path d="M360 214 H432" stroke="#F7F1E5" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <!-- handle -->
+  <path d="M478 188 H520 C548 188 556 214 552 246 L548 302 C544 332 522 344 496 334 L454 316" fill="none" stroke="#173F35" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- base -->
+  <path d="M306 400 H494 L512 494 C514 506 504 516 492 516 H308 C296 516 286 506 288 494Z" fill="#173F35"/>
+  <path d="M306 400 H494 L490 424 H310Z" fill="#0F2B24"/>
+  <circle cx="350" cy="464" r="24" fill="#F2B84B"/>
+  <circle cx="350" cy="464" r="12" fill="#173F35"/>
+  <path d="M350 442 V452" stroke="#173F35" stroke-width="4" stroke-linecap="round"/>
+  <rect x="392" y="446" width="84" height="10" rx="5" fill="#F7F1E5" opacity=".55"/>
+  <rect x="392" y="468" width="56" height="10" rx="5" fill="#F7F1E5" opacity=".3"/>
+  <circle cx="468" cy="478" r="7" fill="#E86A33"/>
+
+  <!-- fruit -->
+  <g>
+    <ellipse cx="138" cy="488" rx="58" ry="34" fill="#E86A33"/>
+    <ellipse cx="122" cy="480" rx="40" ry="22" fill="#F29B55"/>
+    <path d="M138 458 C146 438 168 434 180 440 C168 454 152 460 138 458Z" fill="#173F35"/>
+    <circle cx="652" cy="492" r="42" fill="#F2B84B"/>
+    <circle cx="652" cy="492" r="30" fill="#F7D37E"/>
+    <path d="M632 468 L620 448 M672 468 L686 450 M652 460 V436" stroke="#173F35" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="704" cy="512" rx="40" ry="24" fill="#173F35"/>
+    <ellipse cx="704" cy="508" rx="24" ry="12" fill="#2F5D48" opacity=".8"/>
+  </g>
+
+  <!-- motion marks -->
+  <g fill="none" stroke="#173F35" stroke-width="5" stroke-linecap="round" opacity=".35">
+    <path d="M270 214 C250 236 252 270 268 294"/><path d="M238 200 C212 232 214 282 236 314"/>
+    <path d="M530 118 C558 150 558 196 538 226"/>
+  </g>
+  <g fill="#F7F1E5">
+    <circle cx="692" cy="292" r="8" fill="#F2B84B"/><circle cx="722" cy="240" r="5" fill="#E86A33"/><circle cx="92" cy="302" r="7" fill="#F7F1E5"/>
+  </g>
+</svg>

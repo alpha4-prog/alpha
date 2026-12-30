@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="Illustration of a Kigali juice bar owner with a commercial blender">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F2E7"/><stop offset="1" stop-color="#EDE1CC"/>
+    </linearGradient>
+    <linearGradient id="apron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EE7B43"/><stop offset="1" stop-color="#DA5B27"/>
+    </linearGradient>
+    <linearGradient id="juice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6B646"/><stop offset="1" stop-color="#E86A33"/>
+    </linearGradient>
+    <pattern id="awning" width="72" height="40" patternUnits="userSpaceOnUse">
+      <rect width="36" height="40" fill="#173F35"/><rect x="36" width="36" height="40" fill="#F7F1E5"/>
+    </pattern>
+  </defs>
+
+  <!-- wall and sun -->
+  <rect width="720" height="900" fill="#173F35"/>
+  <rect x="34" y="34" width="652" height="832" rx="40" fill="url(#wall)"/>
+  <circle cx="566" cy="156" r="98" fill="#F2B84B"/>
+  <circle cx="566" cy="156" r="64" fill="none" stroke="#E86A33" stroke-opacity=".55" stroke-width="3"/>
+
+  <!-- hanging sign shape -->
+  <rect x="96" y="98" width="198" height="64" rx="32" fill="#173F35"/>
+  <circle cx="134" cy="130" r="12" fill="#E86A33"/>
+  <rect x="158" y="123" width="98" height="14" rx="7" fill="#F7F1E5"/>
+
+  <!-- Kigali hills -->
+  <path d="M34 470 C150 402 250 448 356 430 C468 410 556 356 686 402 V866 H34Z" fill="#C9D9C1"/>
+  <path d="M34 520 C160 474 252 512 362 490 C480 466 572 474 686 448 V866 H34Z" fill="#9DB7A1"/>
+  <g fill="#F7F1E5" opacity=".65">
+    <rect x="94" y="430" width="40" height="26" rx="3"/><rect x="142" y="416" width="52" height="32" rx="3"/>
+    <rect x="560" y="390" width="46" height="28" rx="3"/><rect x="612" y="404" width="38" height="24" rx="3"/>
+  </g>
+
+  <!-- awning -->
+  <path d="M34 288 H686 V330 C660 360 630 330 604 330 C578 330 552 360 524 330 C496 300 470 360 440 330 C414 300 388 360 360 330 C334 300 304 360 278 330 C250 300 224 360 196 330 C168 300 142 360 116 330 C92 304 66 356 34 330Z" fill="url(#awning)"/>
+  <rect x="34" y="276" width="652" height="22" fill="#0F2D26"/>
+
+  <!-- woman -->
+  <g>
+    <!-- neck -->
+    <rect x="340" y="434" width="48" height="62" rx="20" fill="#8E5A3A"/>
+    <!-- shoulders and blouse -->
+    <path d="M258 604 C270 520 304 486 364 486 C424 486 460 520 472 604 L486 760 H246Z" fill="#FBF6EC"/>
+    <path d="M258 604 C266 548 288 512 320 494 L320 760 H246Z" fill="#EFE5D3" opacity=".7"/>
+    <!-- arms -->
+    <path d="M262 590 C214 630 198 690 222 734 C236 758 262 756 270 734 L282 690" fill="#8E5A3A"/>
+    <path d="M470 590 C520 632 534 690 508 736 C492 760 466 756 460 732 L446 690" fill="#8E5A3A"/>
+    <path d="M274 612 C256 632 248 656 252 682" fill="none" stroke="#74462B" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+    <!-- apron -->
+    <path d="M302 520 C330 546 398 546 430 520 L452 760 H280Z" fill="url(#apron)"/>
+    <path d="M302 520 L318 504 M430 520 L416 504" stroke="#C24B1F" stroke-width="10" stroke-linecap="round"/>
+    <rect x="330" y="640" width="74" height="56" rx="16" fill="#FBF6EC" opacity=".22"/>
+    <path d="M330 656 H404" stroke="#FBF6EC" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+    <!-- head -->
+    <circle cx="364" cy="380" r="66" fill="#9C6441"/>
+    <!-- hair -->
+    <path d="M298 374 C292 306 332 286 368 288 C414 290 438 322 430 378 C416 346 392 330 364 330 C334 330 312 344 298 374Z" fill="#17211D"/>
+    <circle cx="422" cy="300" r="34" fill="#17211D"/>
+    <path d="M306 358 C300 384 300 404 306 422" fill="none" stroke="#17211D" stroke-width="16" stroke-linecap="round"/>
+    <!-- ears and jewellery -->
+    <circle cx="298" cy="390" r="10" fill="#8E5A3A"/>
+    <circle cx="298" cy="410" r="7" fill="#F2B84B"/>
+    <circle cx="437" cy="390" r="9" fill="#8E5A3A" opacity=".0"/>
+    <!-- face -->
+    <path d="M336 384 C342 378 350 378 356 384" fill="none" stroke="#17211D" stroke-width="5" stroke-linecap="round"/>
+    <path d="M374 384 C380 378 388 378 394 384" fill="none" stroke="#17211D" stroke-width="5" stroke-linecap="round"/>
+    <path d="M340 410 C352 426 378 426 390 410" fill="none" stroke="#5B2F20" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="330" cy="402" r="8" fill="#E86A33" opacity=".3"/>
+    <circle cx="398" cy="402" r="8" fill="#E86A33" opacity=".3"/>
+    <path d="M360 392 l4 12 l-8 2" fill="none" stroke="#74462B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- counter -->
+  <rect x="34" y="734" width="652" height="132" fill="#D7B48C"/>
+  <rect x="34" y="734" width="652" height="22" fill="#F0D8B8"/>
+  <rect x="34" y="756" width="652" height="14" fill="#B88E64" opacity=".55"/>
+  <g stroke="#B88E64" stroke-width="4" opacity=".55">
+    <path d="M188 770 V866"/><path d="M512 770 V866"/>
+  </g>
+  <rect x="286" y="786" width="148" height="62" rx="16" fill="#173F35"/>
+  <circle cx="360" cy="817" r="15" fill="#F2B84B"/>
+  <path d="M360 806 V822 M353 814 H367" stroke="#173F35" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- blender -->
+  <g>
+    <rect x="74" y="642" width="104" height="22" rx="9" fill="#173F35"/>
+    <rect x="88" y="614" width="76" height="30" rx="8" fill="#0F2B24"/>
+    <path d="M80 646 H172 L160 722 C158 732 150 738 140 738 H112 C102 738 94 732 92 722Z" fill="#173F35"/>
+    <rect x="104" y="676" width="44" height="34" rx="10" fill="#2A5347"/>
+    <circle cx="126" cy="692" r="10" fill="#F2B84B"/>
+    <circle cx="126" cy="692" r="4" fill="#173F35"/>
+    <!-- jar -->
+    <path d="M86 520 H166 L154 646 H98Z" fill="#FBF7EF" opacity=".88"/>
+    <path d="M93 574 H159 L152 640 H100Z" fill="url(#juice)"/>
+    <path d="M92 574 C106 560 120 584 136 570 C146 562 154 566 160 572 V586 H92Z" fill="#F6B646"/>
+    <path d="M166 548 H184 C194 548 198 558 196 568 L192 594 C190 606 180 612 168 606" fill="none" stroke="#173F35" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- fruit bowl and mangoes -->
+  <g>
+    <path d="M508 708 C524 742 608 742 624 708Z" fill="#173F35"/>
+    <circle cx="540" cy="696" r="26" fill="#E86A33"/>
+    <circle cx="584" cy="690" r="30" fill="#F2B84B"/>
+    <circle cx="560" cy="672" r="22" fill="#F29B55"/>
+    <path d="M584 662 C590 644 608 640 618 646 C608 658 594 664 584 662Z" fill="#173F35"/>
+    <ellipse cx="654" cy="712" rx="28" ry="18" fill="#E86A33"/>
+    <path d="M648 696 C650 684 662 680 670 684" fill="none" stroke="#173F35" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- phone on counter -->
+  <g transform="rotate(-8 236 690)">
+    <rect x="222" y="652" width="36" height="66" rx="9" fill="#102C25"/>
+    <rect x="226" y="658" width="28" height="50" rx="5" fill="#F7F1E5"/>
+    <rect x="230" y="664" width="20" height="14" rx="4" fill="#E86A33"/>
+    <rect x="230" y="682" width="20" height="5" rx="2.5" fill="#173F35" opacity=".5"/>
+    <rect x="230" y="691" width="14" height="5" rx="2.5" fill="#F2B84B"/>
+  </g>
+
+  <!-- plant -->
+  <g>
+    <path d="M634 592 C604 548 616 508 646 492 C660 534 654 566 634 592Z" fill="#2F5D48"/>
+    <path d="M646 600 C660 552 692 532 714 536 C706 570 680 592 646 600Z" fill="#173F35"/>
+    <path d="M642 600 C628 564 600 552 580 558 C590 582 614 598 642 600Z" fill="#4F7C62"/>
+    <path d="M610 604 H672 L662 678 H620Z" fill="#E86A33"/>
+    <rect x="604" y="596" width="74" height="18" rx="9" fill="#C24B1F"/>
+  </g>
+
+  <!-- floating sparkles -->
+  <g fill="#E86A33">
+    <path d="M214 180 l6 18 l18 6 l-18 6 l-6 18 l-6 -18 l-18 -6 l18 -6Z"/>
+    <circle cx="632" cy="476" r="7"/><circle cx="78" cy="464" r="6" fill="#F2B84B"/>
+  </g>
+  <path d="M418 110 C472 90 520 96 556 122" fill="none" stroke="#173F35" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 12"/>
+  <path d="M552 110 L562 124 L544 128" fill="none" stroke="#173F35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

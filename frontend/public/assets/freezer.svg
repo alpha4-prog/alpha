@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Chest freezer illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7E8CF"/><stop offset="1" stop-color="#EDD4AC"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE4E0"/><stop offset="1" stop-color="#9EC4C2"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#EFE5D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="138" cy="120" r="96" fill="#173F35" opacity=".92"/>
+  <circle cx="138" cy="120" r="64" fill="none" stroke="#F7F1E5" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="680" cy="140" r="116" fill="#F2B84B" opacity=".85"/>
+  <path d="M0 486 H800 V600 H0Z" fill="#D8C2A0"/>
+  <path d="M0 486 H800" stroke="#B79C74" stroke-width="5"/>
+  <ellipse cx="400" cy="500" rx="270" ry="26" fill="#765B38" opacity=".35"/>
+
+  <!-- glass top -->
+  <rect x="176" y="214" width="448" height="88" rx="26" fill="#173F35"/>
+  <rect x="190" y="224" width="420" height="70" rx="18" fill="url(#glass)"/>
+  <g>
+    <rect x="242" y="240" width="34" height="54" rx="9" fill="#E86A33"/>
+    <rect x="252" y="228" width="14" height="16" rx="4" fill="#173F35"/>
+    <rect x="292" y="252" width="34" height="42" rx="9" fill="#F2B84B"/>
+    <rect x="302" y="240" width="14" height="16" rx="4" fill="#173F35"/>
+    <rect x="372" y="244" width="34" height="50" rx="9" fill="#173F35"/>
+    <rect x="382" y="232" width="14" height="16" rx="4" fill="#F7F1E5"/>
+    <rect x="430" y="252" width="34" height="42" rx="9" fill="#F7F1E5"/>
+    <rect x="440" y="240" width="14" height="16" rx="4" fill="#E86A33"/>
+    <rect x="490" y="240" width="34" height="54" rx="9" fill="#E86A33"/>
+    <rect x="500" y="228" width="14" height="16" rx="4" fill="#173F35"/>
+  </g>
+  <path d="M206 242 C240 230 260 246 286 236" fill="none" stroke="#F7F1E5" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  <rect x="492" y="208" width="112" height="18" rx="9" fill="#E86A33"/>
+
+  <!-- body -->
+  <rect x="176" y="292" width="448" height="198" rx="28" fill="url(#body)"/>
+  <rect x="176" y="292" width="448" height="36" rx="18" fill="#E2D4BE"/>
+  <path d="M176 330 H624" stroke="#CDBCA2" stroke-width="4"/>
+  <rect x="176" y="398" width="448" height="18" fill="#173F35" opacity=".92"/>
+  <path d="M204 456 H322" stroke="#173F35" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+  <path d="M204 474 H286" stroke="#173F35" stroke-opacity=".15" stroke-width="10" stroke-linecap="round"/>
+  <rect x="504" y="438" width="86" height="30" rx="15" fill="#E86A33"/>
+  <circle cx="526" cy="453" r="7" fill="#F7F1E5"/>
+  <path d="M542 453 H574" stroke="#F7F1E5" stroke-width="6" stroke-linecap="round"/>
+  <!-- feet -->
+  <rect x="208" y="490" width="44" height="18" rx="8" fill="#173F35"/>
+  <rect x="548" y="490" width="44" height="18" rx="8" fill="#173F35"/>
+
+  <!-- snow / cool marks -->
+  <g fill="none" stroke="#173F35" stroke-opacity=".4" stroke-width="5" stroke-linecap="round">
+    <path d="M112 318 v28 M98 332 h28 M104 324 l16 16 M120 324 l-16 16"/>
+    <path d="M660 356 v22 M649 367 h22 M653 361 l13 12 M666 361 l-13 12"/>
+  </g>
+  <g fill="#173F35">
+    <circle cx="706" cy="236" r="6"/><circle cx="732" cy="280" r="4"/><circle cx="96" cy="230" r="5"/><circle cx="72" cy="396" r="6" fill="#E86A33"/>
+  </g>
+</svg>

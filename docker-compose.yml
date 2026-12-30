@@ -1,0 +1,64 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-kora}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kora}
+      POSTGRES_DB: ${POSTGRES_DB:-kora}
+    ports:
+      - "5432:5432"
+    volumes:
+      - kora_pgdata:/var/lib/postgresql/data
+      # The generated schema is kept in backend/sql/schema.sql. The API also
+      # creates tables on startup (AUTO_CREATE_TABLES=true), so the dump below
+      # is optional and mainly documents the data model.
+      # - ./backend/sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-kora} -d ${POSTGRES_DB:-kora}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: development
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-kora}:${POSTGRES_PASSWORD:-kora}@db:5432/${POSTGRES_DB:-kora}
+      ALLOWED_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      JWT_SECRET: ${JWT_SECRET:-dev-only-change-this-secret-before-production}
+      AUTO_CREATE_TABLES: "true"
+      SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
+      ENABLE_SCHEDULER: ${ENABLE_SCHEDULER:-true}
+      PAYMENT_PROVIDER: ${PAYMENT_PROVIDER:-mock}
+      PAYPACK_CLIENT_ID: ${PAYPACK_CLIENT_ID:-}
+      PAYPACK_CLIENT_SECRET: ${PAYPACK_CLIENT_SECRET:-}
+      PAYPACK_WEBHOOK_MODE: ${PAYPACK_WEBHOOK_MODE:-}
+      PAYMENT_WEBHOOK_SECRET: ${PAYMENT_WEBHOOK_SECRET:-}
+      LOCKOUT_PROVIDER: ${LOCKOUT_PROVIDER:-mock}
+      MDM_WEBHOOK_URL: ${MDM_WEBHOOK_URL:-}
+      MDM_WEBHOOK_SECRET: ${MDM_WEBHOOK_SECRET:-}
+      WHATSAPP_TOKEN: ${WHATSAPP_TOKEN:-}
+      WHATSAPP_PHONE_NUMBER_ID: ${WHATSAPP_PHONE_NUMBER_ID:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      - kora_uploads:/app/uploads
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "3000:3000"
+
+volumes:
+  kora_pgdata:
+  kora_uploads:

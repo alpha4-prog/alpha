@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Solar kiosk kit illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8E3B0"/><stop offset="1" stop-color="#EFC777"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24554A"/><stop offset="1" stop-color="#0F2D26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFF6D8"/><stop offset="1" stop-color="#F2B84B"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="112" r="86" fill="#E86A33"/>
+  <g stroke="#E86A33" stroke-width="7" stroke-linecap="round">
+    <path d="M640 4 V28"/><path d="M640 196 V220"/><path d="M532 112 H556"/><path d="M724 112 H748"/>
+    <path d="M564 36 L580 52"/><path d="M700 172 L716 188"/><path d="M716 36 L700 52"/><path d="M580 172 L564 188"/>
+  </g>
+  <path d="M0 478 H800 V600 H0Z" fill="#173F35"/>
+  <path d="M0 478 C160 444 280 490 420 466 C570 440 680 472 800 456 V486 H0Z" fill="#8FAD96" opacity=".6"/>
+  <ellipse cx="392" cy="534" rx="290" ry="24" fill="#0B241E" opacity=".5"/>
+
+  <!-- solar panel -->
+  <g>
+    <path d="M96 404 L194 196 H424 L326 404Z" fill="#10231F"/>
+    <path d="M114 392 L202 208 H408 L320 392Z" fill="url(#panel)"/>
+    <g stroke="#9EC4C2" stroke-opacity=".65" stroke-width="4">
+      <path d="M150 392 L228 208"/><path d="M192 392 L258 208"/><path d="M238 392 L292 208"/><path d="M286 392 L328 208"/>
+      <path d="M133 344 H353"/><path d="M160 290 H376"/><path d="M187 238 H399"/>
+    </g>
+    <path d="M166 410 L256 420" stroke="#173F35" stroke-width="16" stroke-linecap="round"/>
+    <path d="M218 408 V482" stroke="#0F2B24" stroke-width="16" stroke-linecap="round"/>
+    <path d="M174 484 H264" stroke="#0F2B24" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <!-- battery -->
+  <g>
+    <rect x="322" y="352" width="204" height="134" rx="26" fill="#F7F1E5"/>
+    <rect x="322" y="352" width="204" height="42" rx="21" fill="#173F35"/>
+    <circle cx="356" cy="374" r="9" fill="#F2B84B"/>
+    <rect x="380" y="368" width="78" height="10" rx="5" fill="#F7F1E5" opacity=".6"/>
+    <rect x="352" y="420" width="144" height="34" rx="12" fill="#173F35" opacity=".12"/>
+    <rect x="364" y="431" width="42" height="12" rx="6" fill="#E86A33"/>
+    <rect x="414" y="431" width="42" height="12" rx="6" fill="#F2B84B"/>
+    <rect x="464" y="431" width="20" height="12" rx="6" fill="#173F35" opacity=".25"/>
+    <circle cx="480" cy="374" r="6" fill="#E86A33"/>
+    <path d="M406 492 V514 M430 492 V514" stroke="#173F35" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- cable -->
+  <path d="M278 486 C308 522 464 488 512 508 C548 524 572 512 594 492" fill="none" stroke="#173F35" stroke-width="9" stroke-linecap="round"/>
+  <path d="M286 420 C304 432 314 446 320 460" fill="none" stroke="#E86A33" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 12"/>
+
+  <!-- bulb -->
+  <g>
+    <circle cx="640" cy="430" r="96" fill="#F2B84B" opacity=".24"/>
+    <circle cx="640" cy="430" r="68" fill="#F2B84B" opacity=".3"/>
+    <path d="M604 392 C604 346 676 346 676 392 C676 418 662 426 658 446 H622 C618 426 604 418 604 392Z" fill="url(#glow)" stroke="#173F35" stroke-width="8"/>
+    <path d="M626 446 L632 426 C638 436 642 436 648 426 L654 446" fill="none" stroke="#173F35" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="622" y="454" width="36" height="22" rx="8" fill="#F7F1E5" stroke="#173F35" stroke-width="7"/>
+    <path d="M630 486 H650" stroke="#173F35" stroke-width="7" stroke-linecap="round"/>
+    <g fill="none" stroke="#F7F1E5" stroke-width="6" stroke-linecap="round">
+      <path d="M640 310 V290"/><path d="M566 336 L550 320"/><path d="M714 336 L730 320"/><path d="M544 410 H522"/><path d="M736 410 H758"/>
+      <path d="M574 476 L560 490"/><path d="M706 476 L720 490"/>
+    </g>
+  </g>
+
+  <g fill="#F7F1E5">
+    <circle cx="86" cy="112" r="7"/><circle cx="210" cy="84" r="4"/><circle cx="448" cy="126" r="5" fill="#173F35"/>
+  </g>
+</svg>
